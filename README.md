@@ -15,5 +15,5 @@ Interested in data analytics, BI and data science. Reach me on [LinkedIn](https:
 
 ## Tools
 
-**Data:** SQL, Python, Excel, Google Sheets, Looker Studio, Tableau, Power BI<br>
+**Data:** SQL, Python, Excel, Google Sheets, Looker Studio, Tableau<br>
 **Automation and workflow:** Google Apps Script, Git
